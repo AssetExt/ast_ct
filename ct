@@ -4,8 +4,8 @@
 /* 8====================================================D
 /*  Dumped With     : Asset Dumper (By Dev_Z)
 /*  Roblox Version  : version-a6be0dc9d0dd480e
-/*  Time Taken      : 16621 ms
-/*  Total Offsets   : 483
+/*  Time Taken      : 17041 ms
+/*  Total Offsets   : 478
 /* 8====================================================D
 */
 
@@ -46,11 +46,9 @@ namespace Offsets {
     }
 
     namespace Attribute {
-         inline constexpr uintptr_t Key          = 0x0;
-         inline constexpr uintptr_t Size         = 0x58;
-         inline constexpr uintptr_t TypeIdRva    = 0x8e4aef4;
-         inline constexpr uintptr_t TypeIdRvaNew = 0x8e4aefc;
-         inline constexpr uintptr_t Value        = 0x8;
+         inline constexpr uintptr_t Key   = 0x0;
+         inline constexpr uintptr_t Size  = 0x58;
+         inline constexpr uintptr_t Value = 0x8;
     }
 
     namespace AttributesMap {
@@ -63,7 +61,7 @@ namespace Offsets {
          inline constexpr uintptr_t ClusterNode  = 0xe0;
          inline constexpr uintptr_t Color3       = 0x11c;
          inline constexpr uintptr_t Locked       = 0x121;
-         inline constexpr uintptr_t Massless     = 0x122;
+         inline constexpr uintptr_t Massless     = 0x68;
          inline constexpr uintptr_t Primitive    = 0x178;
          inline constexpr uintptr_t Reflectance  = 0xf4;
          inline constexpr uintptr_t Shape        = 0x1a8;
@@ -154,8 +152,8 @@ namespace Offsets {
          inline constexpr uintptr_t GameLoaded     = 0x5b8;
          inline constexpr uintptr_t JobId          = 0x108;
          inline constexpr uintptr_t PlaceId        = 0x1a0;
-         inline constexpr uintptr_t PlaceVersion   = 0x1a4;
-         inline constexpr uintptr_t PrimitiveCount = 0x418;
+         inline constexpr uintptr_t PlaceVersion   = 0x1bc;
+         inline constexpr uintptr_t PrimitiveCount = 0x430;
          inline constexpr uintptr_t ScriptContext  = 0x440;
          inline constexpr uintptr_t ServerIP       = 0x5a0;
          inline constexpr uintptr_t ToRenderView1  = 0x1d8;
@@ -254,7 +252,7 @@ namespace Offsets {
          inline constexpr uintptr_t Position               = 0x500;
          inline constexpr uintptr_t RichText               = 0x7c8;
          inline constexpr uintptr_t Rotation               = 0xd0;
-         inline constexpr uintptr_t ScreenGui_Enabled      = 0x300;
+         inline constexpr uintptr_t ScreenGui_Enabled      = 0x33f;
          inline constexpr uintptr_t Size                   = 0x520;
          inline constexpr uintptr_t Text                   = 0x7c8;
          inline constexpr uintptr_t TextColor3             = 0xae0;
@@ -267,7 +265,7 @@ namespace Offsets {
          inline constexpr uintptr_t AutomaticScalingEnabled = 0x1c6;
          inline constexpr uintptr_t AutoRotate              = 0x1c5;
          inline constexpr uintptr_t BreakJointsOnDeath      = 0x1c7;
-         inline constexpr uintptr_t CameraOffset            = 0x118;
+         inline constexpr uintptr_t CameraOffset            = 0x110;
          inline constexpr uintptr_t DisplayDistanceType     = 0x174;
          inline constexpr uintptr_t DisplayName             = 0xa0;
          inline constexpr uintptr_t EvaluateStateMachine    = 0x1c8;
@@ -357,11 +355,8 @@ namespace Offsets {
     }
 
     namespace Luau {
-         inline constexpr uintptr_t dumpgco          = 0x23fef10;
          inline constexpr uintptr_t lua_checkstack   = 0x1ea79ea;
-         inline constexpr uintptr_t lua_newstate     = 0x5f0d2e0;
          inline constexpr uintptr_t luaD_Throw       = 0x237ae80;
-         inline constexpr uintptr_t luaH_dummynode   = 0x6858f30;
          inline constexpr uintptr_t luaO_pushfstring = 0x2376380;
          inline constexpr uintptr_t LuaVMLoad        = 0x97ecf0;
          inline constexpr uintptr_t PushInstance     = 0x4b9fac0;
@@ -462,7 +457,7 @@ namespace Offsets {
     }
 
     namespace Player {
-         inline constexpr uintptr_t AccountAge            = 0x34c;
+         inline constexpr uintptr_t AccountAge            = 0x384;
          inline constexpr uintptr_t CameraMode            = 0x398;
          inline constexpr uintptr_t DisplayName           = 0x128;
          inline constexpr uintptr_t HealthDisplayDistance = 0x3c0;
@@ -499,7 +494,7 @@ namespace Offsets {
 
     namespace ProximityPrompt {
          inline constexpr uintptr_t ActionText            = 0x98;
-         inline constexpr uintptr_t Enabled               = 0x68;
+         inline constexpr uintptr_t Enabled               = 0x11e;
          inline constexpr uintptr_t GamepadKeyCode        = 0x104;
          inline constexpr uintptr_t HoldDuration          = 0x108;
          inline constexpr uintptr_t KeyCode               = 0x10c;
@@ -559,7 +554,7 @@ namespace Offsets {
     }
 
     namespace RunService {
-         inline constexpr uintptr_t HeartbeatFPS  = 0xc8;
+         inline constexpr uintptr_t HeartbeatFPS  = 0xc0;
          inline constexpr uintptr_t HeartbeatTask = 0xd8;
     }
 
@@ -611,10 +606,10 @@ namespace Offsets {
     }
 
     namespace SpawnLocation {
-         inline constexpr uintptr_t AllowTeamChangeOnTouch = 0x38;
+         inline constexpr uintptr_t AllowTeamChangeOnTouch = 0x39;
          inline constexpr uintptr_t Enabled                = 0x68;
          inline constexpr uintptr_t ForcefieldDuration     = 0x1d0;
-         inline constexpr uintptr_t Neutral                = 0x96;
+         inline constexpr uintptr_t Neutral                = 0x1da;
          inline constexpr uintptr_t TeamColor              = 0x1d4;
     }
 
@@ -688,8 +683,8 @@ namespace Offsets {
          inline constexpr uintptr_t CanBeDropped         = 0x4a8;
          inline constexpr uintptr_t Enabled              = 0x4a9;
          inline constexpr uintptr_t Grip                 = 0x49c;
-         inline constexpr uintptr_t ManualActivationOnly = 0x4aa;
-         inline constexpr uintptr_t RequiresHandle       = 0x17c;
+         inline constexpr uintptr_t ManualActivationOnly = 0x95;
+         inline constexpr uintptr_t RequiresHandle       = 0x184;
          inline constexpr uintptr_t TextureId            = 0x350;
          inline constexpr uintptr_t Tooltip              = 0x458;
     }
@@ -748,7 +743,7 @@ namespace Offsets {
          inline constexpr uintptr_t AirProperties            = 0x228;
          inline constexpr uintptr_t FallenPartsDestroyHeight = 0x204;
          inline constexpr uintptr_t Gravity                  = 0x210;
-         inline constexpr uintptr_t Primitives               = 0x2b0;
+         inline constexpr uintptr_t Primitives               = 0x298;
          inline constexpr uintptr_t worldStepsPerSec         = 0x870;
     }
 
